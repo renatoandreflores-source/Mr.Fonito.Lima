@@ -1,0 +1,734 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght=300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    background-color: #000c14;
+    overflow-x: hidden;
+}
+
+.bg-light { background-color: #001220; }
+.bg-blue-light { background-color: #000c14; }
+.bg-gray { background-color: #011627; }
+
+.section-container {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.8rem;
+    color: #ffffff;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: #a0aec0;
+    margin-bottom: 50px;
+}
+
+/* NAVIGATION HEADER */
+header {
+    background-color: #000a12;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+/* CONTEXTO GLOBAL DEL LOGO: Alineación perfecta */
+.logo {
+    color: #ffffff;
+    font-size: 1.8rem;     /* Subimos ligeramente el tamaño de la letra para que compita con el logo */
+    font-weight: 700;
+    display: flex;
+    align-items: center;   /* CORRECCIÓN: Centra verticalmente el texto con la imagen */
+    gap: 14px;             /* Un poco más de espacio elegante entre la foto y las letras */
+}
+
+/* LOGO DESTACADO */
+.logo-img {
+    height: 50px;          
+    width: auto;           
+    object-fit: contain;
+    border-radius: 8px;    
+    display: block;        /* Elimina espacios fantasmas debajo de la imagen */
+}
+
+.nav-links ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #a0aec0;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #1ea1f2;
+}
+
+.btn-carrito {
+    background-color: #1ea1f2;
+    color: #ffffff;
+    padding: 10px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.3s;
+}
+
+.btn-carrito:hover { background-color: #1580c4; }
+
+/* HERO SECTION */
+.hero-section {
+    background-color: #000c14;
+    padding: 70px 20px;
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text { flex: 1; text-align: left; }
+.hero-subtitle { color: #a0aec0; font-size: 1.2rem; margin-bottom: 15px; }
+.hero-title { font-size: 4.5rem; font-weight: 700; line-height: 1.1; margin-bottom: 25px; }
+.hero-description { color: #e2e8f0; font-size: 1.1rem; line-height: 1.6; margin-bottom: 35px; }
+.hero-buttons { display: flex; gap: 15px; }
+
+.btn-hero-dark {
+    background-color: #1ea1f2;
+    color: #ffffff;
+    padding: 14px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+.btn-hero-dark:hover { background-color: #1580c4; }
+
+.btn-hero-outline {
+    background-color: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    padding: 12px 26px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+.btn-hero-outline:hover { background-color: rgba(255, 255, 255, 0.1); }
+
+.hero-image-wrapper { flex: 1; display: flex; justify-content: center; }
+.hero-image-wrapper img {
+    max-width: 100%;
+    height: 400px;
+    object-fit: contain;
+    filter: drop-shadow(0 20px 30px rgba(0,0,0,0.7));
+}
+
+/* CARDS GRID & PRODUCT GRID */
+.products-grid, .cards-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.guide-card, .product-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    color: #000c14;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.guide-card { padding: 40px 30px; width: 260px; text-align: center; }
+.product-card { width: 270px; overflow: hidden; display: flex; flex-direction: column; }
+
+.guide-card:hover, .product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(30, 161, 242, 0.3);
+}
+
+.card-icon i, .fa-brands-icon i {
+    font-size: 3rem;
+    color: #1ea1f2;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.guide-card h3, .product-info h3 { font-size: 1.3rem; margin-bottom: 12px; font-weight: 700; color: #000c14; }
+.guide-card p, .product-info p { color: #4a5568; font-size: 0.95rem; margin-bottom: 25px; line-height: 1.5; }
+
+.product-img-holder {
+    height: 220px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f7fafc;
+}
+
+.product-info { padding: 24px; text-align: left; }
+.product-price { font-size: 1.6rem; color: #1ea1f2; font-weight: 700; margin-bottom: 15px; }
+
+.btn-guide, .btn-agregar-carrito {
+    display: inline-block;
+    background-color: #1ea1f2;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+    transition: background-color 0.2s;
+}
+.btn-guide:hover, .btn-agregar-carrito:hover { background-color: #1580c4; }
+
+/* FORMS */
+.contact-form { max-width: 600px; margin: 0 auto; }
+.form-group { margin-bottom: 20px; }
+.contact-form input, .contact-form textarea {
+    width: 100%; padding: 18px; background-color: #000c14;
+    border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px;
+    font-size: 1rem; color: #ffffff; outline: none;
+}
+.contact-form input:focus, .contact-form textarea:focus { border-color: #1ea1f2; }
+.btn-submit {
+    width: 100%; background-color: #1ea1f2; color: #ffffff; border: none;
+    padding: 18px; border-radius: 12px; font-size: 1.1rem; font-weight: 600; cursor: pointer;
+}
+.btn-submit:hover { background-color: #1580c4; }
+
+/* FOOTER */
+footer {
+    background-color: #000a12; color: #a0aec0; padding: 40px 20px; text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05); margin-top: 40px;
+}
+
+@media (max-width: 992px) {
+    .hero-container { flex-direction: column; text-align: center; }
+    .hero-title { font-size: 3.2rem; }
+}
+/* CONFIGURACIÓN DEL ACORDEÓN DESPLEGABLE */
+.tema-card {
+    background-color: #1a1a1a; /* Manteniendo el tono oscuro de la web */
+    border: 1px solid #333;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tema-header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #242424;
+}
+
+.tema-header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #ffffff;
+}
+
+.icono-arrow {
+    color: #ff9f43; /* Tono naranja característico */
+    transition: transform 0.3s ease;
+}
+
+/* CONTENEDOR PRINCIPAL: Ahora alinea las tarjetas de forma horizontal */
+.temas-container {
+    display: flex;
+    flex-wrap: wrap;       /* Si no entran todas en pantallas chicas, bajan a la siguiente fila */
+    gap: 20px;             /* Espacio de separación entre tarjetas */
+    justify-content: center;
+    width: 100%;
+    max-width: 1200px;     /* Ampliamos el ancho máximo para albergar la fila */
+    margin: 0 auto;
+}
+
+/* TARJETA HORIZONTAL: Se adaptan para ser columnas */
+.tema-card {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 12px;
+    flex: 1 1 calc(25% - 20px); /* Intenta ocupar el 25% del ancho (4 tarjetas por fila) */
+    min-width: 250px;           /* Evita que se compriman demasiado en pantallas medianas */
+    display: flex;
+    flex-direction: column;     /* El contenido se apila verticalmente dentro de la columna */
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+/* CABECERA DE LA TARJETA (Título e Icono) */
+.tema-header {
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;    /* Alínea el emoji/título hacia abajo en la misma tarjeta */
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    background-color: #242424;
+    min-height: 120px;         /* Asegura que todas las tarjetas tengan la misma altura visual */
+    justify-content: center;
+}
+
+.tema-header h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #ffffff;
+    line-height: 1.4;
+}
+
+.icono-flecha {
+    font-size: 0.9rem;
+    color: #ff9f43;
+    transition: transform 0.3s ease;
+    margin-top: 5px;
+}
+
+/* CONTENIDO DESPLEGABLE INFERIOR */
+.tema-contenido {
+    max-height: 0;
+    padding: 0 20px;
+    opacity: 0;
+    overflow: hidden;
+    background-color: #1e1e1e;
+    color: #cccccc;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    text-align: left;
+    transition: max-height 0.35s ease-out, padding 0.3s ease, opacity 0.2s ease;
+}
+
+/* ESTADOS ACTIVOS AL HACER CLIC */
+.tema-card.activo {
+    border-color: #ff9f43;
+    box-shadow: 0 8px 16px rgba(255, 159, 67, 0.2);
+    transform: translateY(-4px); /* Pequeño levante elegante */
+}
+
+.tema-card.activo .tema-contenido {
+    max-height: 280px;         /* Espacio suficiente para albergar el texto explicativo */
+    padding: 20px;
+    opacity: 1;
+    border-top: 1px solid #333;
+}
+
+.tema-card.activo .icono-flecha {
+    transform: rotate(180deg); /* La flecha apunta hacia arriba indicando despliegue */
+}
+/* ESTILO PARA EL EMOJI EN LA CABECERA */
+.tema-emoji {
+    font-size: 2.5rem;    /* Hace que el emoji sea grande y llamativo */
+    margin-bottom: 5px;   /* Separa el emoji del título que viene abajo */
+    display: block;
+}
+/* FONTO OSCURECIDO DEL MODAL */
+.modal-carrito {
+    display: none; /* Inicia oculto */
+    position: fixed;
+    z-index: 2000; /* Asegura que se superponga a todo el diseño */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo traslúcido oscuro */
+    backdrop-filter: blur(4px); /* Suave desenfoque de fondo */
+    align-items: center;
+    justify-content: center;
+}
+
+/* CAJA DEL MENÚ */
+.modal-contenido {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 16px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    animation: aparecerModal 0.3s ease-out;
+    overflow: hidden;
+}
+
+@keyframes aparecerModal {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* ENCABEZADO */
+.modal-header {
+    padding: 20px;
+    background-color: #242424;
+    border-bottom: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h2 {
+    font-size: 1.3rem;
+    color: #ffffff;
+    margin: 0;
+}
+
+.btn-cerrar {
+    background: none;
+    border: none;
+    color: #aaa;
+    font-size: 1.8rem;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.btn-cerrar:hover { color: #ff4d4d; }
+
+/* CUERPO - LISTA DE EQUIPOS */
+.modal-cuerpo {
+    padding: 20px;
+    max-height: 300px;
+    overflow-y: auto; /* Permite scroll si hay muchos productos */
+    color: #cccccc;
+}
+
+.item-carrito-modal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #2a2a2a;
+}
+.item-carrito-modal:last-child { border-bottom: none; }
+
+/* PIE DE PÁGINA Y BOTÓN DE WHATSAPP */
+.modal-footer {
+    padding: 20px;
+    background-color: #242424;
+    border-top: 1px solid #333;
+}
+
+.modal-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+.modal-total strong { color: #ff9f43; }
+
+.btn-confirmar-wa {
+    width: 100%;
+    background-color: #25d366; /* Color oficial de WhatsApp */
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: background-color 0.2s;
+}
+.btn-confirmar-wa:hover {
+    background-color: #1ebd58;
+}
+.hero-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Esto hace que la foto llene el espacio elegantemente sin aplastarse */
+    border-radius: 12px; /* Le da unas esquinas redondeadas estéticas */
+}
+/* SECCIÓN DE CONTACTO GENERAL */
+.contacto-section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contacto-titulo {
+    font-size: 2.2rem;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.contacto-sub {
+    color: #aaaaaa;
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+}
+
+/* GRID DE DOS COLUMNAS */
+.contacto-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.contacto-card {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 16px;
+    padding: 30px;
+    flex: 1 1 calc(50% - 30px);
+    min-width: 300px;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.contacto-card h3 {
+    font-size: 1.4rem;
+    color: #ffffff;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.contacto-card p {
+    color: #888888;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+/* BOTONES DE REDES SOCIALES */
+.links-redes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn-red {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: transform 0.2s, filter 0.2s;
+}
+
+.btn-red:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+
+/* Colores de marca oficiales */
+.instagram { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+.facebook { background-color: #1877f2; }
+.tiktok { background-color: #000000; border: 1px solid #333; }
+
+/* DISEÑO DE LAS SEDES */
+.lista-sedes {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.lista-sedes li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    background-color: #242424;
+    border-radius: 8px;
+    border-left: 4px solid #ff9f43; /* Detalle naranja representativo */
+}
+
+.lista-sedes li i {
+    font-size: 1.4rem;
+    color: #ff9f43;
+}
+
+.lista-sedes li div {
+    display: flex;
+    flex-direction: column;
+}
+
+.lista-sedes li strong {
+    color: #ffffff;
+    font-size: 1.1rem;
+}
+
+.lista-sedes li span {
+    color: #aaaaaa;
+    font-size: 0.85rem;
+}
+/* CONTENEDOR PRINCIPAL DEL BANNER */
+.banner-movimiento-container {
+    width: 100%;
+    overflow: hidden; 
+    background-color: #0d0d0d; 
+    border-bottom: 2px solid #242424;
+    padding: 15px 0;
+    display: flex;
+    align-items: center;
+}
+
+/* RUTA O FILA QUE SE MUEVE */
+.banner-movimiento-track {
+    display: flex;
+    width: max-content;
+    /* Subimos a 40s para que avance a una velocidad de lectura agradable */
+    animation: moverBanner 40s linear infinite; 
+}
+
+/* CADA BLOQUE DEL BANNER */
+.banner-slide {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0 45px; /* Un poquito más de aire entre secciones */
+}
+
+/* CONTROL DE LAS IMÁGENES INTEGRADAS */
+.banner-slide img {
+    height: 60px; 
+    width: auto;
+    object-fit: contain; /* Cambiado a contain para que los productos aislados no se recorten */
+    background-color: transparent; /* Si las fotos tienen fondo transparente o negro, se adaptan */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+/* ESTILO DEL TEXTO */
+.banner-texto {
+    color: #ffffff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+/* Intercalamos el color de los textos (impares blanco, pares naranja Mr.Fonito) */
+.banner-slide:nth-child(even) .banner-texto {
+    color: #ff9f43; 
+}
+
+/* DETENER CUANDO SE PONE EL CURSOR EN ENTRADA */
+.banner-movimiento-container:hover .banner-movimiento-track {
+    animation-play-state: paused;
+}
+
+/* ANIMACIÓN INFINITA */
+@keyframes moverBanner {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%); /* Hace el bucle invisible al ojo humano */
+    }
+}
+/* ============================================================ */
+/* 📱 OPTIMIZACIONES EXCLUSIVAS PARA CELULARES (MÓVIL)         */
+/* ============================================================ */
+@media (max-width: 768px) {
+    
+    /* 1. SECCIÓN DE PORTADA (HERO) */
+    /* Cambiamos el orden para que en celular primero se lea el texto y la foto quede abajo */
+    .hero-container {
+        display: flex;
+        flex-direction: column-reverse; 
+        gap: 25px;
+        padding: 30px 15px;
+        text-align: center;
+    }
+
+    .hero-text-wrapper h1 {
+        font-size: 2.2rem; /* Achicamos un poco el título principal para que no se corte */
+        line-height: 1.2;
+    }
+
+    .hero-text-wrapper p {
+        font-size: 1rem;
+        margin-bottom: 25px;
+    }
+
+    /* Ajustamos los botones de comprar y asesoría para que se apilen bien */
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .hero-buttons .btn {
+        width: 100%; /* Hacemos que los botones ocupen todo el ancho del cel para que sea más fácil tocarlos */
+        justify-content: center;
+    }
+
+    /* Redimensionamos el contenedor de la imagen para que no ocupe toda la pantalla */
+    .hero-image-wrapper img {
+        max-height: 280px;
+        object-fit: cover;
+    }
+
+    /* 2. BANNER EN MOVIMIENTO INFINITO */
+    /* En celulares el espacio es reducido, así que controlamos el tamaño */
+    .banner-slide img {
+        height: 40px; /* Reducimos la altura de los productos en la cinta */
+        gap: 10px;
+    }
+
+    .banner-texto {
+        font-size: 0.9rem; /* Letras un poco más sutiles */
+    }
+    
+    .banner-slide {
+        padding: 0 25px; /* Menos espacio muerto entre los anuncios */
+    }
+}

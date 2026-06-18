@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nombre": "iPhone 15 Pro Max",
+    "descripcion": "Titanio, cámara 48MP, chip A17 Pro",
+    "precio": 5499,
+    "imagen": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 2,
+    "nombre": "iPad Pro 12.9\"",
+    "descripcion": "Chip M2, pantalla Liquid Retina",
+    "precio": 4299,
+    "imagen": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 3,
+    "nombre": "MacBook Pro 14\"",
+    "descripcion": "Chip M3 Pro, 18GB RAM",
+    "precio": 7999,
+    "imagen": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=500&q=80"
+  },
+  {
+    "id": 4,
+    "nombre": "Apple Watch Series 9",
+    "descripcion": "GPS y monitor de salud",
+    "precio": 1899,
+    "imagen": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=500&q=80"
+  }
+]
